@@ -7,7 +7,7 @@ Here, you'll find guides, explanations, and how-tos to help you set up, customiz
 
 ## 🛠️ Getting Started
 
-* [Installation & Setup](Installation-and-Setup.md)
+* [Installation & Setup](https://github.com/BrandonAustin01/Caine/wiki/%E2%9A%99%EF%B8%8F-Installation-&-Setup-Guide)
 * [Deploying Slash Commands](Deploying-Commands.md)
 * [Environment Variables (.env)](Environment-Variables.md)
 * [Bot Permissions Guide](Permissions.md)
@@ -35,7 +35,7 @@ Here, you'll find guides, explanations, and how-tos to help you set up, customiz
 
 ## 🤝 Contributing
 
-* [How to Contribute](Contributing.md)
+* [How to Contribute](https://github.com/BrandonAustin01/Caine/wiki/%F0%9F%A4%9D-Contributing-to-Caine-Bot)
 * [Issue Templates Guide](Issue-Templates.md)
 * [Feature Requests & Bugs](Discussion-Workflow.md)
 * [Code Style & Commit Messages](Style-Guide.md)
