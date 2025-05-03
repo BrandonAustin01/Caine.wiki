@@ -1,6 +1,6 @@
 # 📚 Welcome to the CaineBot Wiki
 
-This is the central knowledge base for CaineBot — a modular, security-first Discord bot.
+This is the central knowledge base for Caine — a modular, security-first Discord bot.
 Here, you'll find guides, explanations, and how-tos to help you set up, customize, and contribute to Caine.
 
 ---
