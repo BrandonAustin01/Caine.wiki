@@ -1,5 +1,3 @@
-# ⚙️ Installation & Setup Guide — Caine
-
 Welcome to the official setup guide for Caine, your modular, security-first Discord bot. This guide will walk you through installing and configuring the bot from scratch.
 
 ---
