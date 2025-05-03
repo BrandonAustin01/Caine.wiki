@@ -1,5 +1,3 @@
-# 🤝 Contributing to Caine Bot
-
 Thank you for considering contributing to **Caine**, the modular, security-first Discord bot. Your contributions help improve the project for everyone.
 
 ---
